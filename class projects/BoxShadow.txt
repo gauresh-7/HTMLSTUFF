@@ -1,0 +1,94 @@
+// Apply Shadow Effects : Text Shadow, Box Shadow
+
+CSS TEXT SHADOW 
+-- horizontal shadow, vertical shadow, color 
+
+h1{
+    text-shadow: 2px 2px red
+}
+
+
+Box shadow : is used to apply one or more shadows to an element 
+
+// horizontal and vertical shadow
+
+
+CSS FLEXBOX 
+
+Flexbox --> short of flexible Box layout module 
+
+It is the layout for araanging the elements in rows or columns 
+
+Components : 
+
+1. Container --> Parent container like <Div></Div>
+
+2. Flex Items --> Items inside the parent container 
+
+Properties : 
+
+flex-direction --> Direction of flex Items in the flex container , row, column, row-reverse, column-reverse
+
+flex-wrap  --> specifies whether the flex-items should be wrap or not , wrap, no-wrap, wrap-reverse
+
+flex-flow --> shorthand property, 
+
+justify-content --> It is used to align the flex -items when they do not use all available space 
+
+center, flex-start, flex-end, space-around, space-between, space-evenly
+
+align-items --> It is used to align the flex items when they don not use space (vertically)
+
+center 
+flex-start 
+flex-end 
+stretch
+baseline 
+normal 
+
+align-content(Homework)
+
+
+TRANSITIONS : 
+
+1. CSS property on which you want to add effect 
+
+2. Duration of effect 
+
+
+Transition-Timing-function--> speed curve of the transition 
+
+ease --> sloe start, fast, end slow (default)
+
+linear : same slow and fast speed 
+
+Ease-in --> start with slow 
+
+Ease-out --> ends with slow 
+
+ease-in-out : slow start, slow end 
+
+
+OverFlow Property : 
+
+This property is used to control what happens to content that is too big to fit into an area
+
+
+Properties : 
+
+visible (default) : content comes outside 
+
+hidden : The overflow is trimeed, rest of the content not visible 
+
+scroll : Scrollbar is added 
+
+auto : Only add scrollbar when it is necessary 
+
+
+
+
+
+
+
+
+

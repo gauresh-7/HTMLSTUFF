@@ -1,0 +1,8 @@
+.product{
+    text-align: left;
+    text-decoration-line: underline;
+    text-size-adjust: 100em;
+}
+.product:hover{
+    transform: scale(100);
+}

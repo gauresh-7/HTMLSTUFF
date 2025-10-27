@@ -1,0 +1,62 @@
+// CSS GRID LAYOUT 
+
+Combination of rows and columns
+
+
+// Difference between Grid and Flex : Grid : 2dimensionals, with rows and columns 
+Flexbox -- 1 dimensional (either with rows or columns)
+
+
+Components of Grid : 
+
+1. Grid Container : Parent container <div></div>
+
+2. Grid Items : the items inside the container ()
+
+// gap property : 
+
+row-gap 
+column-gap 
+gap 
+
+// The grid column start and grid column end 
+
+grid-column-start --> where to start a grid-item 
+
+grid-column-end --> where to end a grid item 
+
+// grid-template-columns : number of columns in your grid layout and it can define the width of each column 
+
+
+// grid-template rows :
+
+it defines the height of each row 
+
+
+
+// Justify content : is used to align the grid-items when they do not use all available
+space 
+
+// space-evenly
+// space-around 
+// space-between
+// center 
+// start 
+// end 
+
+
+// align-content : It is also used to align the grid-items when they do not use all the 
+available space on the vertical axis 
+
+// space-evenly 
+// space-around 
+// space-between
+// center 
+// start 
+// end 
+
+
+
+// Create a Grid of Images 2*2. grid-column-start, grid-column-end, grid-row-start, grid-row-end 
+
+

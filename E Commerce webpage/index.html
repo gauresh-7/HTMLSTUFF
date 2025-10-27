@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head class="head">
+    <title>Welcome to Clutch.in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="darkmode">
+    <p>We give you everything you need to absolutely dominate the ranks</p>
+    
+    <header class="header">
+        <h1 class="sitetitle">_Clutch.in</h1>
+        <button class="themetoggle" onclick="toggleTheme()">Don't do it (Light Mode)</button>
+    </header>
+
+    <main class="container">
+        <section class="productgrid">
+            <!-- Product 1 -->
+            <div class="productcard">
+                <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6534/6534091_sd.jpg;maxHeight=640;maxWidth=250?format=webp" alt="Razer Laptop">
+                <h2>Razer Blade</h2>
+                <p class="price">₹210,000</p>
+                <p class="description">
+                    The Razer Blade 16 combines sleek design with top-tier performance, featuring up to an RTX 5090 GPU and a vibrant 240Hz QHD+ OLED display. It’s thin, powerful, and premium.
+                </p>
+                <button class="add-to-cart">Add to cart?</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="productcard">
+                <img src="https://p2-ofp.static.pub/fes/cms/2025/06/09/01ddwgodo1utjp1drl8u2mghc871ag843500.png" alt="Lenovo">
+                <h2>Lenovo Legion 5</h2>
+                <p class="price">₹160,000</p>
+                <p class="description">
+                    The Lenovo Legion 5 offers strong gaming performance with Ryzen CPUs and RTX GPUs, smooth displays, and a responsive RGB keyboard. Great value for gamers.
+                </p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="productcard">
+                <img src="https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1721988892/Croma%20Assets/Computers%20Peripherals/Laptop/Images/305888_0_ppkjvd.png?tr=w-1000" alt="Acer Predator">
+                <h2>Acer Predator Helios</h2>
+                <p class="price">₹180,000</p>
+                <p class="description">
+                    The Acer Predator Helios delivers powerful gaming performance with high-refresh displays, RTX graphics, and solid cooling.
+                </p>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <h2>Wanna keep your rig upgraded? Contact us</h2>
+            <form>
+                <input type="email" placeholder="Enter your Email" required>
+                <input type="tel" placeholder="Who even uses phone these days?">
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; Trademarks reserved Clutch.in</p>
+        </footer>
+    </main>
+
+    <script>
+        function toggleTheme() {
+            if (document.body.classList.contains("darkmode")) {
+                document.body.classList.remove("darkmode");
+                document.body.style.backgroundColor = "white";
+            } else {
+                document.body.classList.add("darkmode");
+                document.body.style.backgroundColor = "#232323";
+            }
+        }
+    </script>
+</body>
+</html>
